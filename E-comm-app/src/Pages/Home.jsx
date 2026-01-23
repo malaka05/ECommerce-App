@@ -1,10 +1,11 @@
+import HeroSection from "../Components/Organisam/HeroSection";
 
 
 const Home =()=>{
 
     return(
         <>
-        <h1> This is Home</h1>
+        <HeroSection/>
         
         </>
 
