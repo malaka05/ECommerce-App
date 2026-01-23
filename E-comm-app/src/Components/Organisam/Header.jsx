@@ -19,6 +19,8 @@ const Header  = () =>{
                                     <Nav.Link href="#products">Products</Nav.Link>
                                 </Nav>
 
+                                <SearchBar/>
+                                
                                 <div className="d-flex-gap-3 ms-3">
                                     <Button variant="outline-primary" className="position-relative">
                                         <i className="bi bi-person" style={{fontSize:'1.25rem'}}></i>
@@ -30,7 +32,7 @@ const Header  = () =>{
                                     </Button>
 
                                 </div>
-                                <SearchBar/>
+
 
                             </Navbar.Collapse>
 
